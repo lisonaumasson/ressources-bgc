@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mes ressources</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #f5f5f7;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: #ffffff;
+      border-radius: 18px;
+      border: 0.5px solid #e0e0e0;
+      overflow: hidden;
+    }
+    .header {
+      padding: 28px 24px 18px;
+      border-bottom: 0.5px solid #e8e8e8;
+    }
+    .header .label {
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: #999;
+      margin-bottom: 6px;
+      text-transform: lowercase;
+    }
+    .header h1 {
+      font-size: 20px;
+      font-weight: 500;
+      color: #1a1a1a;
+      line-height: 1.35;
+    }
+    .body { padding: 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+    .section-label {
+      font-size: 11px;
+      font-weight: 600;
+      color: #aaa;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-top: 10px;
+    }
+    .item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+    .item:hover { opacity: 0.85; }
+    .item .icon { font-size: 22px; flex-shrink: 0; }
+    .item .info { flex: 1; }
+    .item .info .name { font-size: 13px; font-weight: 500; }
+    .item .info .sub { font-size: 11px; opacity: 0.85; margin-top: 1px; }
+    .item .num { font-size: 12px; font-weight: 500; white-space: nowrap; }
+    .item .num-big { font-size: 22px; font-weight: 500; }
+
+    /* Violet — service */
+    .violet { background: #EEEDFE; border: 0.5px solid #CECBF6; }
+    .violet .icon, .violet .name, .violet .num { color: #3C3489; }
+    .violet .sub { color: #534AB7; }
+
+    /* Vert — local */
+    .vert { background: #E1F5EE; border: 0.5px solid #9FE1CB; }
+    .vert .icon, .vert .name, .vert .num { color: #085041; }
+    .vert .sub { color: #0F6E56; }
+
+    /* Orange — violences */
+    .orange { background: #FAEEDA; }
+    .orange .icon, .orange .name, .orange .sub, .orange .num, .orange .num-big { color: #854F0B; }
+
+    /* Gris — neutre */
+    .gris { background: #f5f5f7; border: 0.5px solid #e0e0e0; }
+    .gris .icon, .gris .num, .gris .num-big { color: #555; }
+    .gris .name { color: #1a1a1a; }
+    .gris .sub { color: #777; }
+
+    /* Rouge — urgences */
+    .rouge { background: #FCEBEB; }
+    .rouge .icon, .rouge .name, .rouge .num, .rouge .num-big { color: #A32D2D; }
+
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+
+    .footer {
+      padding: 14px 24px;
+      border-top: 0.5px solid #e8e8e8;
+      font-size: 10px;
+      color: #aaa;
+      text-align: center;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+<div class="card">
+
+  <div class="header">
+    <div class="label">mes ressources</div>
+    <h1>Des personnes sont là,<br>quoi qu'il arrive.</h1>
+  </div>
+
+  <div class="body">
+
+    <div class="section-label">Ton service — des gens qui te connaissent</div>
+
+    <a href="tel:0553020448" class="item violet">
+      <i class="ti ti-home-heart icon"></i>
+      <div class="info">
+        <div class="name">Placement familial</div>
+        <div class="sub">en journée · Bergerac</div>
+      </div>
+      <div class="num">05 53 02 04 48</div>
+    </a>
+
+    <a href="tel:0553022705" class="item violet">
+      <i class="ti ti-user-check icon"></i>
+      <div class="info">
+        <div class="name">Service Contrat Jeune Majeur</div>
+        <div class="sub">accompagnement après 18 ans</div>
+      </div>
+      <div class="num">05 53 02 27 05</div>
+    </a>
+
+    <div class="section-label">Assistantes sociales de secteur</div>
+
+    <a href="tel:0553020400" class="item vert">
+      <i class="ti ti-users icon"></i>
+      <div class="info">
+        <div class="name">CMS Bergerac</div>
+        <div class="sub">assistante sociale · aides · droits</div>
+      </div>
+      <div class="num">05 53 02 04 00</div>
+    </a>
+
+    <a href="tel:0553020490" class="item vert">
+      <i class="ti ti-users icon"></i>
+      <div class="info">
+        <div class="name">CMS Lalinde</div>
+        <div class="sub">assistante sociale · aides · droits</div>
+      </div>
+      <div class="num">05 53 02 04 90</div>
+    </a>
+
+    <div class="section-label">Associations &amp; services locaux — Bergerac</div>
+
+    <a href="tel:0553582527" class="item vert">
+      <i class="ti ti-briefcase icon"></i>
+      <div class="info">
+        <div class="name">Mission Locale du Bergeracois</div>
+        <div class="sub">emploi · formation · droits · 16-25 ans</div>
+      </div>
+      <div class="num">05 53 58 25 27</div>
+    </a>
+
+    <a href="tel:0553633230" class="item vert">
+      <i class="ti ti-building-community icon"></i>
+      <div class="info">
+        <div class="name">CIDFF Dordogne</div>
+        <div class="sub">droits des femmes · juridique · social</div>
+      </div>
+      <div class="num">05 53 63 32 30</div>
+    </a>
+
+    <a href="tel:0553020470" class="item vert">
+      <i class="ti ti-heart icon"></i>
+      <div class="info">
+        <div class="name">Planning familial — CPEF</div>
+        <div class="sub">santé · contraception · écoute · gratuit</div>
+        <div class="sub">permanences mercredi 12h–16h30 (hors vacances scolaires)</div>
+      </div>
+      <div class="num">05 53 02 04 70</div>
+    </a>
+
+    <a href="tel:0619374681" class="item vert">
+      <i class="ti ti-map-pin icon"></i>
+      <div class="info">
+        <div class="name">Les Petits Cailloux</div>
+        <div class="sub">accueil parents-enfants · bienveillant</div>
+      </div>
+      <div class="num">06 19 37 46 81</div>
+    </a>
+
+    <div class="section-label">Pour toi et ton bébé</div>
+
+    <a href="tel:0553614977" class="item violet">
+      <i class="ti ti-brain icon"></i>
+      <div class="info">
+        <div class="name">Équipe Prunelle — psy périnatalité</div>
+        <div class="sub">soutien maman · bébé · lien affectif</div>
+      </div>
+      <div class="num">05 53 61 49 77</div>
+    </a>
+
+    <a href="tel:0553020470" class="item violet">
+      <i class="ti ti-baby-carriage icon"></i>
+      <div class="info">
+        <div class="name">PMI — Protection Maternelle Infantile</div>
+        <div class="sub">suivi bébé · aides · sans jugement</div>
+      </div>
+      <div class="num">05 53 02 04 70</div>
+    </a>
+
+    <div class="section-label">Si tu vis des violences</div>
+
+    <a href="tel:3919" class="item orange">
+      <i class="ti ti-phone icon"></i>
+      <div class="info">
+        <div class="name">Violences Femmes Info</div>
+        <div class="sub">gratuit · 24h/24 · confidentiel</div>
+      </div>
+      <div class="num-big">3919</div>
+    </a>
+
+    <a href="sms:114&body=Aide" class="item orange">
+      <i class="ti ti-message icon"></i>
+      <div class="info">
+        <div class="name">SMS discret si tu ne peux pas parler</div>
+        <div class="sub">envoie "Aide" au 114</div>
+      </div>
+      <div class="num-big">114</div>
+    </a>
+
+    <div class="section-label">Mal-être, besoin de parler</div>
+
+    <a href="tel:3114" class="item gris">
+      <i class="ti ti-ear icon"></i>
+      <div class="info">
+        <div class="name">Prévention suicide</div>
+        <div class="sub">24h/24 · gratuit</div>
+      </div>
+      <div class="num-big">3114</div>
+    </a>
+
+    <div class="section-label">Urgences vitales</div>
+
+    <div class="grid2">
+      <a href="tel:17" class="item rouge">
+        <i class="ti ti-shield icon"></i>
+        <div class="info">
+          <div class="name">Police</div>
+          <div class="num-big">17</div>
+        </div>
+      </a>
+      <a href="tel:15" class="item rouge">
+        <i class="ti ti-ambulance icon"></i>
+        <div class="info">
+          <div class="name">SAMU</div>
+          <div class="num-big">15</div>
+        </div>
+      </a>
+    </div>
+
+    <a href="tel:115" class="item gris">
+      <i class="ti ti-bed icon"></i>
+      <div class="info">
+        <div class="name">Hébergement d'urgence</div>
+        <div class="sub">SIAO · 24h/24</div>
+      </div>
+      <div class="num-big">115</div>
+    </a>
+
+    <div class="section-label">Le violentomètre</div>
+
+    <div style="border-radius:12px; overflow:hidden; border:0.5px solid #e0e0e0;">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 600" width="100%" style="display:block;">
+        <!-- Fond blanc -->
+        <rect width="372" height="600" fill="#fff"/>
+
+        <!-- Titre -->
+        <rect x="0" y="0" width="372" height="48" fill="#2c2c2c"/>
+        <text x="186" y="20" text-anchor="middle" fill="#fff" font-family="-apple-system,sans-serif" font-size="13" font-weight="700">LE VIOLENTOMÈTRE</text>
+        <text x="186" y="38" text-anchor="middle" fill="#ccc" font-family="-apple-system,sans-serif" font-size="9.5">Ma relation est-elle basée sur le consentement ?</text>
+
+        <!-- ZONE VERTE -->
+        <rect x="0" y="48" width="372" height="170" fill="#E8F5E9"/>
+        <rect x="0" y="48" width="8" height="170" fill="#2e7d32"/>
+        <text x="20" y="66" fill="#1b5e20" font-family="-apple-system,sans-serif" font-size="11" font-weight="700">✔ PROFITE</text>
+
+        <!-- Items verts -->
+        <text x="20" y="84"  fill="#2e7d32" font-family="-apple-system,sans-serif" font-size="10">• Il/elle te respecte et te fait confiance</text>
+        <text x="20" y="99"  fill="#2e7d32" font-family="-apple-system,sans-serif" font-size="10">• Il/elle t'écoute et prend en compte tes besoins</text>
+        <text x="20" y="114" fill="#2e7d32" font-family="-apple-system,sans-serif" font-size="10">• Il/elle accepte tes décisions</text>
+        <text x="20" y="129" fill="#2e7d32" font-family="-apple-system,sans-serif" font-size="10">• Il/elle te soutient dans tes projets</text>
+        <text x="20" y="144" fill="#2e7d32" font-family="-apple-system,sans-serif" font-size="10">• Il/elle respecte tes amis, ta famille</text>
+        <text x="20" y="159" fill="#2e7d32" font-family="-apple-system,sans-serif" font-size="10">• Il/elle est attentionné·e et bienveillant·e</text>
+        <text x="20" y="174" fill="#2e7d32" font-family="-apple-system,sans-serif" font-size="10">• Vous résolvez les conflits ensemble, sans violence</text>
+        <text x="20" y="189" fill="#2e7d32" font-family="-apple-system,sans-serif" font-size="10">• Vous vous respectez mutuellement</text>
+
+        <!-- ZONE ORANGE -->
+        <rect x="0" y="218" width="372" height="190" fill="#FFF3E0"/>
+        <rect x="0" y="218" width="8" height="190" fill="#e65100"/>
+        <text x="20" y="236" fill="#bf360c" font-family="-apple-system,sans-serif" font-size="11" font-weight="700">⚠ VIGILANCE — DIS STOP !</text>
+
+        <!-- Items orange -->
+        <text x="20" y="254" fill="#e65100" font-family="-apple-system,sans-serif" font-size="10">• Il/elle se montre jaloux·se ou possessif·ve</text>
+        <text x="20" y="269" fill="#e65100" font-family="-apple-system,sans-serif" font-size="10">• Il/elle te fait des remarques blessantes</text>
+        <text x="20" y="284" fill="#e65100" font-family="-apple-system,sans-serif" font-size="10">• Il/elle te dénigre, te rabaisse en public ou en privé</text>
+        <text x="20" y="299" fill="#e65100" font-family="-apple-system,sans-serif" font-size="10">• Il/elle contrôle ce que tu fais, tes sorties, tes habits</text>
+        <text x="20" y="314" fill="#e65100" font-family="-apple-system,sans-serif" font-size="10">• Il/elle t'isole de tes proches</text>
+        <text x="20" y="329" fill="#e65100" font-family="-apple-system,sans-serif" font-size="10">• Il/elle minimise ou nie les faits qui te blessent</text>
+        <text x="20" y="344" fill="#e65100" font-family="-apple-system,sans-serif" font-size="10">• Il/elle fouille ton téléphone ou tes affaires</text>
+        <text x="20" y="359" fill="#e65100" font-family="-apple-system,sans-serif" font-size="10">• Il/elle te culpabilise pour tout</text>
+        <text x="20" y="374" fill="#e65100" font-family="-apple-system,sans-serif" font-size="10">• Les disputes deviennent de plus en plus fréquentes</text>
+        <text x="20" y="389" fill="#e65100" font-family="-apple-system,sans-serif" font-size="10">• Tu modifies tes comportements par peur de sa réaction</text>
+
+        <!-- ZONE ROUGE -->
+        <rect x="0" y="408" width="372" height="152" fill="#FFEBEE"/>
+        <rect x="0" y="408" width="8" height="152" fill="#b71c1c"/>
+        <text x="20" y="426" fill="#b71c1c" font-family="-apple-system,sans-serif" font-size="11" font-weight="700">🛑 PROTÈGE-TOI — DEMANDE DE L'AIDE</text>
+
+        <!-- Items rouges -->
+        <text x="20" y="444" fill="#c62828" font-family="-apple-system,sans-serif" font-size="10">• Il/elle te frappe, te pousse ou te blesse physiquement</text>
+        <text x="20" y="459" fill="#c62828" font-family="-apple-system,sans-serif" font-size="10">• Il/elle te menace, toi ou tes proches</text>
+        <text x="20" y="474" fill="#c62828" font-family="-apple-system,sans-serif" font-size="10">• Il/elle t'oblige à des actes sexuels non consentis</text>
+        <text x="20" y="489" fill="#c62828" font-family="-apple-system,sans-serif" font-size="10">• Il/elle contrôle tout ton argent</text>
+        <text x="20" y="504" fill="#c62828" font-family="-apple-system,sans-serif" font-size="10">• Il/elle te séquestre ou t'empêche de partir</text>
+        <text x="20" y="519" fill="#c62828" font-family="-apple-system,sans-serif" font-size="10">• Il/elle te menace de se suicider si tu pars</text>
+        <text x="20" y="534" fill="#c62828" font-family="-apple-system,sans-serif" font-size="10">• Tu as peur pour ta sécurité ou celle de tes enfants</text>
+
+        <!-- Footer SVG -->
+        <rect x="0" y="560" width="372" height="40" fill="#2c2c2c"/>
+        <text x="186" y="576" text-anchor="middle" fill="#fff" font-family="-apple-system,sans-serif" font-size="10.5" font-weight="600">3919</text>
+        <text x="186" y="591" text-anchor="middle" fill="#aaa" font-family="-apple-system,sans-serif" font-size="9">Violences Femmes Info · gratuit · 24h/24 · confidentiel</text>
+
+        <!-- Source -->
+        <text x="186" y="555" text-anchor="middle" fill="#999" font-family="-apple-system,sans-serif" font-size="8">Source : Centre Hubertine Auclert / En Avant Toute(s) / Mairie de Paris</text>
+      </svg>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    Tous les appels sont gratuits · Tu as le droit d'être aidée
+  </div>
+
+</div>
+</body>
+</html>
